@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Diseño estructurado | SIMTAB</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<!-- Archivo: diseno-estructurado.html (diseño estructurado). Responsable: equipo SIMTAB. Editen solo lo que está dentro de <section>. -->
+<div class="top"><div class="wrap"><header>
+<svg class="logo" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Vehículo"><rect x="7" y="10" width="50" height="38" rx="8"/><path d="M7 30h50M20 10v20M44 10v20"/><circle cx="19" cy="52" r="5" fill="#14284B"/><circle cx="45" cy="52" r="5" fill="#14284B"/></svg>
+<div><b>SIMTAB · Sistema de transporte interprovincial</b><span>INF-241 "A" · Análisis y Diseño de Sistemas I · UMSA</span></div>
+</header></div></div>
+<nav class="bar" aria-label="Secciones del proyecto"><div class="wrap">
+<div class="tabs">
+<span class="tabd"><a href="index.html" data-tip="Presentación del proyecto y estado de avance por partes">Inicio</a><button class="car" type="button" data-menu="m0" aria-haspopup="true" aria-expanded="false" aria-label="Subtítulos de Inicio">&#9662;</button></span><span class="tabd"><a href="marco-teorico.html" data-tip="Parte I: problema, objetivos, método y cronograma">Marco teórico</a><button class="car" type="button" data-menu="m1" aria-haspopup="true" aria-expanded="false" aria-label="Subtítulos de Marco teórico">&#9662;</button></span><span class="tabd"><a href="analisis-estructurado.html" aria-current="page" data-tip="Parte II: modelo ambiental, DFD, diccionario, procesos, datos y diseño">Análisis estructurado</a><button class="car" type="button" data-menu="m2" aria-haspopup="true" aria-expanded="false" aria-label="Subtítulos de Análisis estructurado">&#9662;</button></span><span class="tabd"><a href="analisis-objetos.html" data-tip="Parte III: modelado con UML">Orientado a objetos</a><button class="car" type="button" data-menu="m3" aria-haspopup="true" aria-expanded="false" aria-label="Subtítulos de Orientado a objetos">&#9662;</button></span><span class="tabd"><a href="boleteria.html" data-tip="El programa de boletería construido a partir del diseño">Boletería</a><button class="car" type="button" data-menu="m4" aria-haspopup="true" aria-expanded="false" aria-label="Subtítulos de Boletería">&#9662;</button></span><span class="tabd"><a href="videos.html" data-tip="Video del proyecto">Videos</a><button class="car" type="button" data-menu="m5" aria-haspopup="true" aria-expanded="false" aria-label="Subtítulos de Videos">&#9662;</button></span><span class="tabd"><a href="contacto.html" data-tip="Universidad, carrera, docente e integrantes">Contacto</a><button class="car" type="button" data-menu="m6" aria-haspopup="true" aria-expanded="false" aria-label="Subtítulos de Contacto">&#9662;</button></span>
+</div>
+<div class="menu" id="m0" hidden>
+<a class="ver" href="index.html">Ver página completa &#8599;</a>
+<a href="index.html#resumen">1. Resumen del proyecto</a>
+<a href="index.html#avance">2. Avance del proyecto</a>
+</div>
+<div class="menu" id="m1" hidden>
+<a class="ver" href="marco-teorico.html">Ver página completa &#8599;</a>
+<a href="marco-teorico.html#introduccion">1. Introducción</a>
+<a href="marco-teorico.html#planteamiento-problema">2. Planteamiento del problema</a>
+<a href="marco-teorico.html#formulacion-problema">3. Formulación del problema</a>
+<a href="marco-teorico.html#objetivos">4. Objetivos</a>
+<a href="marco-teorico.html#metodo-herramientas">5. Método y herramientas</a>
+<a href="marco-teorico.html#cronograma">6. Cronograma propuesto</a>
+</div>
+<div class="menu" id="m2" hidden>
+<a class="ver" href="analisis-estructurado.html">Ver página completa &#8599;</a>
+<span class="grp">Modelo ambiental y DFD</span>
+<a href="analisis-estructurado.html#modelo-ambiental">1. Modelo ambiental</a>
+<a href="analisis-estructurado.html#dfd-nivel-0">2. DFD nivel 0</a>
+<a href="analisis-estructurado.html#explosion-procesos">3. Explosión de procesos</a>
+<span class="grp">Diccionario de datos</span>
+<a href="diccionario-datos.html#diccionario-datos">4. Diccionario de datos</a>
+<span class="grp">Especificaciones de procesos</span>
+<a href="especificaciones-procesos.html#especificaciones-procesos">5. Especificaciones de procesos</a>
+<span class="grp">Modelo de datos</span>
+<a href="modelo-datos.html#modelo-datos">6. Modelo de datos</a>
+<span class="grp">Diseño estructurado</span>
+<a href="diseno-estructurado.html#diagrama-estructura">7. Diagrama de estructura</a>
+<a href="diseno-estructurado.html#interfaces">8. Interfaces principales</a>
+<a href="diseno-estructurado.html#base-datos">9. Base de datos</a>
+</div>
+<div class="menu" id="m3" hidden>
+<a class="ver" href="analisis-objetos.html">Ver página completa &#8599;</a>
+<a href="analisis-objetos.html#casos-uso">1. Casos de uso</a>
+<a href="analisis-objetos.html#clases">2. Diagrama de clases</a>
+<a href="analisis-objetos.html#secuencia">3. Diagrama de secuencia</a>
+<a href="analisis-objetos.html#actividades">4. Diagrama de actividades</a>
+<a href="analisis-objetos.html#estados">5. Diagramas de estados</a>
+</div>
+<div class="menu" id="m4" hidden>
+<a class="ver" href="boleteria.html">Ver página completa &#8599;</a>
+<a href="boleteria.html#resumen">1. Resumen</a>
+<a href="boleteria.html#procesos">2. Procesos que cubre</a>
+<a href="boleteria.html#estado">3. Estado actual</a>
+<a href="programa.html">4. Abrir el programa</a>
+</div>
+<div class="menu" id="m5" hidden>
+<a class="ver" href="videos.html">Ver página completa &#8599;</a>
+<a href="videos.html#video">1. Video del proyecto</a>
+</div>
+<div class="menu" id="m6" hidden>
+<a class="ver" href="contacto.html">Ver página completa &#8599;</a>
+<a href="contacto.html#equipo">1. Datos del equipo</a>
+</div>
+</div></nav>
+<script src="js/sitio.js"></script>
+<div class="wrap">
+<main>
+<section>
+<div class="sub"><a href="analisis-estructurado.html" data-tip="Modelo ambiental, DFD nivel 0 y explosión de procesos">Modelo ambiental y DFD</a><a href="diccionario-datos.html" data-tip="Entidades, almacenes y flujos de datos">Diccionario de datos</a><a href="especificaciones-procesos.html" data-tip="Los doce procesos en español estructurado">Especificaciones de procesos</a><a href="modelo-datos.html" data-tip="Modelo entidad-relación de D1 y D2">Modelo de datos</a><a href="diseno-estructurado.html" aria-current="page" data-tip="Diagrama de estructura, interfaces y base de datos">Diseño estructurado</a></div>
+<h1>Análisis estructurado</h1>
+<p class="muted">Parte II: diseño estructurado.</p>
+<h2 id="diagrama-estructura">7. Diagrama de estructura</h2>
+<p>Pasamos de los procesos del DFD a módulos. El módulo principal llama a cuatro módulos y cada uno controla tres módulos de último nivel, que son los mismos doce procesos que especificamos en español estructurado.</p>
+<figure><div class="fig"><img src="img/diagrama-estructura.svg" alt="Diagrama de estructura con el sistema, cuatro módulos y doce submódulos"></div><figcaption>Figura 9. Diagrama de estructura del sistema de transporte. Fuente: elaboración propia.</figcaption><p class="btn-img"><a class="btn sec sm" href="img/diagrama-estructura.svg" target="_blank" rel="noopener">Ver diagrama de estructura</a></p></figure>
+<h2 id="interfaces">8. Interfaces principales</h2>
+<p>Cada pestaña del <a href="programa.html" data-tip="Abrir el programa de boletería">programa de boletería</a> es una interfaz que cubre uno de los procesos.</p>
+<div class="scroll"><table>
+<tr><th>Interfaz</th><th>Procesos</th><th>Datos que se capturan</th><th>Resultado</th><th>Usa</th></tr>
+<tr><td>Rutas</td><td>1.1</td><td>código, origen, destino, duración, precio</td><td>Ruta guardada en D1</td><td>Administrador</td></tr>
+<tr><td>Vehículos y choferes</td><td>1.2</td><td>placa, marca, modelo, asientos; carnet, nombre, licencia, teléfono</td><td>Registros guardados en D1</td><td>Administrador</td></tr>
+<tr><td>Programar salidas</td><td>1.3</td><td>ruta, vehículo, chofer, fecha, hora</td><td>Salida en D2; asigna ruta y vehículo al chofer</td><td>Administrador</td></tr>
+<tr><td>Vender boletos</td><td>2.1, 2.2, 2.3</td><td>viaje, asiento, nombre, carnet, factura (NIT)</td><td>Disponibilidad, boleto, factura y anulaciones</td><td>Boletero</td></tr>
+<tr><td>Controlar salidas</td><td>3.1, 3.2, 3.3</td><td>autorización, confirmación de salida y de llegada</td><td>Planilla de salidas y estado del viaje</td><td>Terminal y chofer</td></tr>
+<tr><td>Reportes</td><td>4.1, 4.2, 4.3</td><td>tipo, fecha inicial, fecha final, ruta</td><td>Reporte con totales por ruta</td><td>Administrador</td></tr>
+</table></div>
+<h2 id="base-datos">9. Base de datos</h2>
+<p>Pasamos el modelo entidad-relación a tablas. Las claves foráneas llevan el nombre de la clave primaria que referencian.</p>
+<pre class="mini">RUTA(cod_ruta PK, origen, destino, duracion_estimada, precio)
+VEHICULO(placa PK, marca, modelo, capacidad)  -- capacidad entre 10 y 15 asientos
+CHOFER(carnet PK, nombre, licencia, telefono)
+PASAJERO(carnet PK, nombre, telefono)
+VIAJE(cod_viaje PK, cod_ruta FK, placa FK, carnet_chofer FK, fecha, hora_salida,
+      estado, hora_real_salida, hora_real_llegada)
+BOLETO(nro_boleto PK, cod_viaje FK, carnet_pasajero FK, nro_asiento,
+       fecha_venta, monto, estado)
+       restricción: (cod_viaje, nro_asiento) único entre boletos vendidos</pre>
+<p>Con esa restricción cada asiento se vende una sola vez por viaje, que es el problema central que planteamos en el árbol de problemas.</p>
+</section>
+</main>
+<footer>SIMTAB · Universidad Mayor de San Andrés · Carrera de Informática · Análisis y Diseño de Sistemas I (INF-241 "A"), gestión 2026.</footer>
+</div>
+</body>
+</html>
